@@ -201,8 +201,8 @@ def build_squad(country_name):
     return Team(country_name, roster, active_lineup)
 
 def main():
-    home = build_squad("TEAM_1")
-    away = build_squad("TEAM_2")
+    home = build_squad("ENG")
+    away = build_squad("FRA")
 
     match = Match(home, away)
     result = match.simulate()
