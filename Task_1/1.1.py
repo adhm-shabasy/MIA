@@ -39,7 +39,7 @@ def process_match(standings, t1, t2, g1, g2):
 
 def score(t1, t2):
     while True:
-        scores = input(f"{t1} vs {t2} (format 2-0)").strip()
+        scores = input(f"{t1} vs {t2} (format 2-0): ").strip()
         goals = scores.split("-")
         if len(goals) == 2 and goals[0].lstrip("-").isdigit() and goals[1].lstrip("-").isdigit():
             g1 = int(goals[0])

@@ -16,7 +16,7 @@ def fibonacci(n):
 def compute_checksum(ticket_id):
     sum = 0
     for i, char in enumerate(ticket_id):
-        sum = (sum + ord(char) * fibonacci(i)) % 181
+        sum = (sum + ord(char) * fibonacci(i+1)) % 181
     return sum
 
 class TicketCodec:
